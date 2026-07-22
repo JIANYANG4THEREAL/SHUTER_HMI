@@ -1,3 +1,0 @@
-<FanucMenu Name="SHUTER">
-<FanucMenuItem Header="Main" Screen="SHUTER/interface.stm" />
-</FanucMenu>
